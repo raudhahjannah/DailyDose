@@ -56,24 +56,22 @@
 
         <div class="menu-filter" id="menuFilter" aria-label="Filter menu categories">
             <button class="menu-filter-btn active" data-category="all">All Menu</button>
-            <button class="menu-filter-btn" data-category="bundles">Bundles</button>
             <button class="menu-filter-btn" data-category="bestsellers">Bestsellers</button>
             <button class="menu-filter-btn" data-category="cakes">Sliced Cakes</button>
             <button class="menu-filter-btn" data-category="lunch">Lunch Set</button>
-            <button class="menu-filter-btn" data-category="breakfast">Breakfast</button>
             <button class="menu-filter-btn" data-category="appetizers">Appetizers</button>
             <button class="menu-filter-btn" data-category="mains">Mains</button>
-            <button class="menu-filter-btn" data-category="burgers">Burgers</button>
             <button class="menu-filter-btn" data-category="pasta">Pasta</button>
-            <button class="menu-filter-btn" data-category="asians">Asians</button>
-            <button class="menu-filter-btn" data-category="nibbles">Nibbles</button>
-            <button class="menu-filter-btn" data-category="others">Others</button>
-            <button class="menu-filter-btn" data-category="cookies">Cookies</button>
             <button class="menu-filter-btn" data-category="coffee">Coffee</button>
             <button class="menu-filter-btn" data-category="drinks">Other Drinks</button>
         </div>
 
         <div id="menuProducts" class="menu-products"></div>
+
+         <p class="image-credit">
+    Image Credits: All images displayed on this website
+    were generated using Artificial Intelligence (AI).
+</p>
 
         <p class="menu-note">
             * Prices are displayed in Malaysian Ringgit (RM).
@@ -87,6 +85,7 @@
         <h2>Make Every Moment<br>A Little Sweeter.</h2>
         <a href="contact.html" class="about-button">Get In Touch</a>
     </section>
+
 
 </main>
 
@@ -131,202 +130,96 @@
 <script>
 const menuData = [
     {
-        id: "bundles",
-        title: "Dose's Signature Bundles",
-        items: [
-            ["Dose's Mix & Match (4 Slices)", "RM68.00"],
-            ["Dose's Tea Time (2 Slices + 2 Drinks)", "RM52.00"],
-            ["Dose's Family Feast for 4", "RM158.00"],
-            ["Dose's Family Feast for 6", "RM258.00"]
-        ]
-    },
-    {
         id: "bestsellers",
         title: "Bestsellers",
         items: [
-            ["Matilda Cake (S)", "RM29.00"],
-            ["Heavenly Tiramisu Cake in Jar", "RM24.00"],
-            ["Grilled Chicken Chop", "RM29.00"],
-            ["Crispy Chicken Spicy Buttermilk Pasta", "RM29.00"],
-            ["Spaghetti Carbonara", " RM26.00"],
-            ["Chef's Signature Tiramisu (S)", "RM28.00"],
-            ["Berry Pavlova (S)", "RM19.00"]
+            ["Matilda Cake (S)", "RM29.00", "matilda.jpg"],
+            ["Grilled Chicken Chop", "RM29.00", "grilled-chickenchop.jpg"],
+            ["Crispy Chicken Spicy Buttermilk Pasta", "RM29.00", "crispy-cbp.jpg"],
+            ["Spaghetti Carbonara", " RM26.00", "spagehetti-carbonara.jpg"],
+            ["Chef's Signature Tiramisu (S)", "RM28.00", "tiramisu.jpg"],
+            ["Berry Pavlova (S)", "RM19.00", "berry-pavlova.jpg"]
         ]
     },
     {
         id: "cakes",
         title: "Sliced Cakes : Signatures",
         items: [
-            ["London Caramel Chocolate Cake (S)", "RM19.00"],
-            ["Matilda Cake (S)", "RM29.00"],
-            ["Raspberry Pistachio Cake (S)", "RM18.00"],
-            ["Berry Pavlova (S)", "RM19.00"],
-            ["Speculoos Cheesecake (S)", "RM19.00"],
-            ["Double Chocolate Hazelnut (S)", "RM18.00"],
-            ["Original Burnt Cheesecake (S)", "RM17.00"],
-            ["Pandan Gula Melaka (S)", "RM17.00"],
-            ["Carrot Cake (S)", "RM19.00"],
-            ["Macadamia Baked Cheesecake (S)", "RM19.00"]
+            ["London Caramel Chocolate Cake (S)", "RM19.00", "london.jpg"],
+            ["Matilda Cake (S)", "RM29.00", "matilda.jpg"],
+            ["Raspberry Pistachio Cake (S)", "RM18.00", "pistachio.jpg"],
+            ["Berry Pavlova (S)", "RM19.00", "berry-pavlova.jpg"],
+            ["Speculoos Cheesecake (S)", "RM19.00", "speculoos-cheesecake.jpg"],
+            ["Double Chocolate Hazelnut (S)", "RM18.00", "double-ch.jpg"],
         ]
     },
     {
         id: "lunch",
         title: "Lunch Set",
         items: [
-            ["Spaghetti Aglio Olio Crispy Chicken (Lunch Set)", "RM25.00"],
-            ["Grilled Chicken Chop with Rice (Lunch Set)", "RM25.00"],
-            ["Mee Goreng (Lunch Set)", "RM25.00"],
-            ["Classic Breaded Chicken Chop (Lunch Set)", "RM25.00"]
-        ]
-    },
-    {
-        id: "breakfast",
-        title: "Breakfast Menu",
-        items: [
-            ["Big Breakfast", " RM27.00"],
-            ["Tuna Melt Croissant", "RM26.00"],
-            ["Butter Croissant", "RM9.00"],
-            ["French Toast Maple with Syrup & Berries", "RM21.00"]
+            ["Spaghetti Aglio Olio Crispy Chicken (Lunch Set)", "RM25.00", "spagehetti-aglio.jpg"],
+            ["Grilled Chicken Chop with Rice (Lunch Set)", "RM25.00", "grilled-ccwr.jpg"],
+            ["Mee Goreng (Lunch Set)", "RM25.00", "mee-goreng.jpg"],
         ]
     },
     {
         id: "appetizers",
         title: "Appetizers",
         items: [
-            ["Caesar Salad (v)", "RM20.00"],
-            ["Mushroom Soup (v)", "RM19.00"],
-            ["Prawn Gambas", "RM25.00"],
-            ["Cekodok Pisang", "RM18.00"],
-            ["Chicken Mushroom Pot Pie", "RM19.00"],
-            ["Sweet Potato Fries", "RM15.00"]
+            ["Caesar Salad", "RM20.00", "caesar-salad.jpg"],
+            ["Mushroom Soup", "RM19.00", "mushroom-soup.jpg"],
+            ["Cekodok Pisang", "RM18.00", "cekodok-pisang.jpg"],
+            ["Sweet Potato Fries", "RM15.00", "sweet-potato.jpg"]
         ]
     },
     {
         id: "mains",
         title: "Mains",
         items: [
-            ["Grilled Chicken Chop", "RM29.00"],
-            ["Chilli Butter Cream with Mantao Bread", " RM30.00"],
-            ["Fish and Chips", "RM25.00"],
-            ["Grilled Lamb", "RM59.00"],
-            ["Classic Breaded Chicken Chop", "RM28.00"],
-            ["Crispy Fried Chicken Chop", "RM29.00"],
-            ["Pan Seared Salmon", "RM47.00"]
-        ]
-    },
-    {
-        id: "burgers",
-        title: "Burgers",
-        items: [
-            ["Classic GC Beef Burger", "RM29.00"],
-            ["BBQ Beef Bacon Burger", "RM36.00"]
+            ["Grilled Chicken Chop", "RM29.00", "grilled-cc.jpg"],
+            ["Chilli Butter Cream with Mantao Bread", " RM30.00", "chili-mantao.jpg"],
+            ["Fish and Chips", "RM25.00", "fish-chip.jpg"],
+            ["Grilled Lamb", "RM59.00", "grilled-lamb.jpg"],
+            ["Crispy Fried Chicken Chop", "RM29.00", "crispy-fcc.jpg"],
         ]
     },
     {
         id: "pasta",
         title: "Pasta",
         items: [
-            ["Spaghetti Aglio Olio", " RM23.00"],
-            ["Spaghetti Carbonara", " RM29.00"],
-            ["Spaghetti Bolognese", "RM29.00"],
-            ["Crispy Chicken Spicy Buttermilk Pasta", "RM28.00"],
-            ["Spaghetti Masak Lemak Cili Padi", " RM28.00"],
-            ["Spaghetti Meatballs", "RM33.00"],
-            ["Creamy Chicken Pesto", "RM29.00"],
-            ["Cheesy Mac and Cheese", "RM29.00"],
-            ["Creamy Tiger Prawn Pasta", "RM30.00"]
-        ]
-    },
-    {
-        id: "asians",
-        title: "Asians",
-        items: [
-            ["Nasi Daging Dendeng", "RM30.00"],
-            ["Kuey Teow Goreng", "RM25.00"],
-            ["Mee Goreng", "RM25.00"],
-            ["Local Platter", "RM36.00"],
-            ["Nasi Kerabu", "RM30.00"],
-            ["Kampung Fried Rice", "RM26.00"],
-            ["Dose's Signature Nasi Goreng", "RM26.00"],
-            ["Mum's Tomato Rice", "RM27.00"]
-        ]
-    },
-    {
-        id: "nibbles",
-        title: "Nibbles",
-        items: [
-            ["French Fries", "RM16.00"],
-            ["Sweet Potato Fries", "RM20.00"],
-            ["Chicken Tenders", "RM22.00"],
-            ["Cheesy Fries with Streaky Beef", "RM23.00"],
-            ["Mashed Potatoes", "RM9.00"],
-            ["Garlic Bread (3 Pieces)", "RM12.00"],
-            ["Onion Rings", "RM16.00"],
-            ["Buffalo Wings", "RM26.00"]
-        ]
-    },
-    {
-        id: "others",
-        title: "Others",
-        items: [
-            ["Loaded Blueberry Tart", "RM22.00"],
-            ["Old Fashioned Strawberry Tart", "RM21.00"],
-            ["Keylime Tart (S)", "RM16.00"],
-            ["Chef's Signature Tiramisu (S)", "RM28.00"],
-            ["Heavenly Tiramisu Cake in Jar", "RM24.00"],
-            ["Choux Pastries (8pcs)", "RM18.00"],
-            ["Berries Pavlova Nest", "RM18.00"],
-            ["Chocolate Tiramisu in Jar", "RM20.00"],
-            ["Pistachio Tiramisu in Jar", "RM32.00"],
-            ["Dark Chocolate Tart", "RM18.00"],
-            ["Banoffee Pie Tart", "RM18.00"],
-            ["Chocolate Hazelnut Cheese Tart (S)", "RM17.00"],
-            ["Milky Chocolate Cromboloni", "RM18.00"],
-            ["Chocolate Hazelnut Cromboloni", "RM18.00"],
-            ["Pistachio Cromboloni", "RM18.00"]
-        ]
-    },
-    {
-        id: "cookies",
-        title: "Cookies",
-        items: [
-            ["Danish Butter Cookies", "RM32.00"],
-            ["Hazelnut Chocolate Pod Cookies", "RM35.00"],
-            ["Chocolate Chip Cookies", "RM35.00"],
-            ["Butter Cornflakes Cookies", "RM37.00"]
+            ["Spaghetti Aglio Olio", " RM23.00", "spagehetti-aglioolio.jpg"],
+            ["Spaghetti Carbonara", " RM29.00", "spagehetti-carbonara.jpg"],
+            ["Spaghetti Bolognese", "RM29.00", "spagehetti-bolognese.jpg"],
+            ["Crispy Chicken Spicy Buttermilk Pasta", "RM28.00", "crispy-scbp.jpg"],
+            ["Cheesy Mac and Cheese", "RM29.00", "mac-cheese.jpg"],
         ]
     },
     {
         id: "coffee",
         title: "Coffee",
         items: [
-            ["Espresso (H)", "RM8.00"],
-            ["Cafe Latte", " RM13.00"],
-            ["Americano", " RM11.00"],
-            ["Cappuccino", " RM14.00"],
-            ["Caramel Latte", " RM14.00"],
-            ["Chai Latte", " RM11.00"],
-            ["Espresso Macchiato (H)", "RM9.00"],
-            ["Hazelnut Latte", " RM15.00"],
-            ["Mocha Latte", " RM14.00"],
-            ["Toffeenut Latte", "RM15.00"],
-            ["Vanilla Latte", " RM14.00"]
+            ["Espresso (H)", "RM8.00", "espresso.jpg"],
+            ["Cafe Latte", " RM13.00", "cafe-latte.jpg"],
+            ["Americano", " RM11.00", "americano.jpg"],
+            ["Cappuccino", " RM14.00", "cappuccino.jpg"],
+            ["Caramel Latte", " RM14.00", "caramel-latte.jpg"],
+            ["Hazelnut Latte", " RM15.00", "hazelnut-latte.jpg"],
+            ["Mocha Latte", " RM14.00", "mocha-latte.jpg"],
+            ["Vanilla Latte", " RM14.00", "vanilla-latte.jpg"]
         ]
     },
     {
         id: "drinks",
         title: "Drinks: Others",
         items: [
-            ["Teh Tarik", " RM9.00"],
-            ["Chocolate", " RM14.00"],
-            ["Matcha Green Tea Latte", " RM15.00"],
-            ["Iced Soda", " RM16.00"],
-            ["Fresh Cold-Pressed Fruit Juice", " RM17.00"],
-            ["Smoothie", " RM21.00"],
-            ["Milkshake", " RM25.00"],
-            ["Honey Lemon Passion", " RM10.00"],
-            ["Soft Drinks", " RM6.00"],
-            ["Bottled Water (500ml)", "RM4.50"]
+            ["Teh Tarik", " RM9.00", "teh-tarik.jpg"],
+            ["Chocolate", " RM14.00", "air-coklat.jpg"],
+            ["Matcha Green Tea", " RM15.00", "matcha-greentea.jpg"],
+            ["Iced Soda", " RM16.00", "ice-soda.jpg"],
+            ["Milkshake", " RM25.00", "milkshake.jpg"],
+            ["Honey Lemon Passion", " RM10.00", "honey-lemon.jpg"],
+            ["Soft Drinks", " RM6.00", "soft-drinks.jpg"],
+            ["Bottled Water (500ml)", "RM4.50", "bottled-water.jpg"]
         ]
     }
 ];
@@ -356,14 +249,20 @@ function displayMenu(category = "all") {
             const card = document.createElement("article");
             card.className = "menu-item-card";
 
-            const name = document.createElement("h4");
-            name.textContent = item[0];
+            const img = document.createElement("img");
+img.src = "images/" + item[2];
+img.alt = item[0];
+img.className = "menu-item-image";
 
-            const price = document.createElement("span");
-            price.textContent = item[1];
+const name = document.createElement("h4");
+name.textContent = item[0];
 
-            card.appendChild(name);
-            card.appendChild(price);
+const price = document.createElement("span");
+price.textContent = item[1];
+
+card.appendChild(img);
+card.appendChild(name);
+card.appendChild(price);
             grid.appendChild(card);
         });
 
