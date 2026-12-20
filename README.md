@@ -77,9 +77,9 @@ This website was developed as part of the IMD318 group assignment to apply web d
 
 ## 9. WEBSITE LINK
 
-**Live Website:** [Insert your GitHub Pages URL]
+**Live Website:** [(https://raudhahjannah.github.io/DailyDose/)]
 
-**GitHub Repository:** [Insert your GitHub Repository URL]
+**GitHub Repository:** [(https://github.com/raudhahjannah/DailyDose)]
 
 ---
 
